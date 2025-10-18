@@ -1,0 +1,14 @@
+# Dependências do projeto de conversão para Markdown
+# Requer Python 3.10+
+
+# Biblioteca oficial Microsoft MarkItDown com todos os extras
+markitdown[all]>=0.1.0
+
+
+# Alternativas (instalação seletiva)
+# Em ambientes enxutos, substitua a linha acima por apenas os extras que precisar, por exemplo:
+#   markitdown[pdf, docx, pptx]
+# Outros grupos suportados (conforme README oficial):
+#   [pptx], [docx], [xlsx], [xls], [pdf], [outlook], [az-doc-intel], [audio-transcription], [youtube-transcription]
+# Exemplo minimalista para PDF+DOCX:
+#   markitdown[pdf, docx]
